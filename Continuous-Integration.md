@@ -110,8 +110,8 @@ The job consists of the following steps:
 "Test with pytest": This step is left incomplete. You would need to add the command(s) to run your tests with pytest in this section.
 By configuring these steps, the CI workflow sets up the Python environment, installs dependencies, performs linting, sorts imports, and is intended to run tests using pytest. This helps ensure the quality and correctness of the Python application during the CI process.  
 
-</details
+</details>
 
- Both CI configurations utilize GitHub Actions as the CI/CD tool, allowing for automation and validation of key steps in the development process. By incorporating these CI workflows into the project, developers can ensure that changes are tested, validated, and meet the necessary requirements before merging them into the main codebase. This improves the overall reliability and stability of the software being developed.
-  
-</details
+
+Both CI configurations utilize GitHub Actions as the CI/CD tool, allowing for automation and validation of key steps in the development process. By incorporating these CI workflows into the project, developers can ensure that changes are tested, validated, and meet the necessary requirements before merging them into the main codebase. This improves the overall reliability and stability of the software being developed.
+ 
