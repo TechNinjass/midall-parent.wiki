@@ -1,4 +1,4 @@
-## Project setup
+## Front-end Setup
 
 ```
 npm install
