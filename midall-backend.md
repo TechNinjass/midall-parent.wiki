@@ -1,4 +1,4 @@
-# MidAll - Back-end Project 
+## Back-end Setup 
 
 This is built with Flask, Flask-RESTful and Flask-SQLAlchemy.
 ## Pre-requirements
