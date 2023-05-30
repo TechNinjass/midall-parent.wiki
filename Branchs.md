@@ -1,4 +1,5 @@
-### :ringed_planet: Branch Versioning
+## 🪐 Branch Versioning
+
 Managing branch versioning is an important practice for team software development, and GitHub is a source code hosting platform that provides tools for managing this process. GitHub allows you to create new branches from the main branch, work on changes, and then merge the changes back into the main branch when they are ready.
 
 <details>
