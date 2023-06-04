@@ -1,11 +1,13 @@
 ## 🚀 Development Documentation
 
-No processo de desenvolvimento passamos por algumas diretrizes para ter implementações de valor e qualidade no projeto. 
-É possível verificar os detalhes do passo a passo no nosso "Wiki".
+In the development process we went through some guidelines to have value and quality implementations in the project.
+You can check the walkthrough details on our "Wiki".
 
-Em primeiro lugar, definimos nossas Issues e destrinchamos em tarefas, com isso seguimos o padrão do GitFlow para implementar a funcionalidade da tarefa. Ao ser entregue, é feito o processo de CI, Testes e QA.
+First, we define our Issues and break them down into tasks, with that we follow the GitFlow pattern to implement task functionality. Upon delivery, the CI, Testing and QA process is carried out.
 
-### Front-end
+<details>
+
+<summary>⚙️ Front-end</summary>
 
 Para execução do front-end siga o readme.md do repositório abaixo. 
 
@@ -15,15 +17,13 @@ Para mais detalhes da arquitetura, acesse o link abaixo do
 
 Link: https://miro.com/app/board/uXjVMCVa9pE=/
 
-<details>
-
-<summary>Miro Front-end</summary>
-
 <h1 align="center"> <img src = "https://github.com/TechNinjass/midall-parent/blob/main/docs/Images/frontend-miro.png" /></h1>
 
 </details>
 
-### Back-end
+<details>
+
+<summary>⚙️ Back-end</summary>
 
 Para execução do front-end siga o readme.md do repositório abaixo.
 
@@ -34,10 +34,6 @@ No readme está descrito como acessar as rotas e testá-las para melhor entendim
 Para mais detalhes da arquitetura, acesse o link abaixo do 
 
 Link: https://miro.com/app/board/uXjVMCTZABU=/
-
-<details>
-
-<summary>Miro Back-end</summary>
 
 <h1 align="center"> <img src = "https://github.com/TechNinjass/midall-parent/blob/main/docs/Images/backend-miro.png" /></h1>
 
