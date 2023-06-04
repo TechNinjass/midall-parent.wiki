@@ -1,4 +1,4 @@
-## 👾 Issue Control
+## 👾 Issue Tracking
 
 Following the “Issue Tracking” policy with bidirectional tracking. Developers should apply this rule in
 all commits made to the project.
