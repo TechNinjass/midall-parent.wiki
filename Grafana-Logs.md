@@ -1,2 +1,4 @@
 ## 🛰️ Grafana Logs
 
+(Gabriel text)
+
