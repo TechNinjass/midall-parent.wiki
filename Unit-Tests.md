@@ -1,5 +1,11 @@
 ## 🛸 Unit Tests
 
+Unit testing is a software testing practice that focuses on testing individual units of code in isolation. A unit of code generally refers to a small, self-contained function, method, class, or component that can be tested independently of other components in the system.
+
+Unit tests are intended to verify that each unit of code works correctly according to the defined specifications and requirements. They are designed to identify errors, failures, and unwanted behavior in units of code and ensure that those units are working as expected.
+
+When performing unit tests, developers write specific test cases for each unit of code they want to test. These test cases cover different possible scenarios and conditions to verify that the code produces the correct results and properly handles edge cases.
+
 #### 1. Test file organization:
 - Test files are located in the "tests" directory of the project.
 - The test file names follow the naming pattern "*test.py" or "test*.py," which is compatible with the pytest test discovery pattern.
