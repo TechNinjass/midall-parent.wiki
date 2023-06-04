@@ -1,6 +1,6 @@
-## ☄️ Continuous Integration
+## ☄️ Continuous Integration (CI)
  
-:gear: Continuous integration (CI) is the practice of automating the integration of code changes from multiple contributors into a single software project. It’s a primary DevOps best practice, allowing developers to frequently merge code changes into a central repository where builds and tests then run. Automated tools are used to assert the new code’s correctness before integration.
+:gear: Continuous integration is the practice of automating the integration of code changes from multiple contributors into a single software project. It’s a primary DevOps best practice, allowing developers to frequently merge code changes into a central repository where builds and tests then run. Automated tools are used to assert the new code’s correctness before integration.
 A source code version control system is the crux of the CI process. The version control system is also supplemented with other checks like automated code quality tests, syntax style review tools, and more.  
   
 We configure our CI (Continuous Integration) based on our project requirements using GitHub Actions, a native tool of GitHub. We have set up two CI workflows, one for the front-end and another for the back-end, ensuring that certain steps are validated before merging the code.
