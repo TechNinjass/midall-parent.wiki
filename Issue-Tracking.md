@@ -11,7 +11,7 @@ Issue Tracking also allows for communication between team members as it is possi
 
 <br>
 
-#### 1- When committing, put the same Issue number, using the formatting from step 2.
+1- When committing, put the same Issue number, using the formatting from step 2.
 
 <details>
 
@@ -21,7 +21,7 @@ Issue Tracking also allows for communication between team members as it is possi
 
 </details>
 
-#### 2- Put the Issue number, colon, space and description of the commit.
+2- Put the Issue number, colon, space and description of the commit.
 
 <details>
 
