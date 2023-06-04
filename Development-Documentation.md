@@ -13,7 +13,7 @@ To run the front-end follow [readme.md](https://github.com/TechNinjass/midall-fr
 
 For more details of the architecture, visit the link below:
 
-#### 🔗 [Wiki Documentation Link](https://miro.com/app/board/uXjVMCVa9pE=/)
+#### 🔗 [Flowchart Miro Link](https://miro.com/app/board/uXjVMCVa9pE=/)
 
 <h1 align="center"> <img src = "https://github.com/TechNinjass/midall-parent/blob/main/docs/Images/frontend-miro.png" /></h1>
 
@@ -29,6 +29,6 @@ The readme describes how to access the routes and test them for a better underst
 
 For more details of the architecture, visit the link below:
 
-#### 🔗 [Wiki Documentation Link](https://miro.com/app/board/uXjVMCTZABU=/)
+#### 🔗 [Flowchart Miro Link](https://miro.com/app/board/uXjVMCTZABU=/)
 
 <h1 align="center"> <img src = "https://github.com/TechNinjass/midall-parent/blob/main/docs/Images/backend-miro.png" /></h1>
