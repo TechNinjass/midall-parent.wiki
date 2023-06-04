@@ -9,11 +9,9 @@ First, we define our Issues and break them down into tasks, with that we follow 
 
 <summary>⚙️ Front-end</summary>
 
-Para execução do front-end siga o readme.md do repositório abaixo. 
+To run the front-end follow [readme.md](https://github.com/TechNinjass/midall-frontend) from the repository below.
 
-Link: https://github.com/TechNinjass/midall-frontend
-
-Para mais detalhes da arquitetura, acesse o link abaixo do 
+For more details of the architecture, visit the link below:
 
 Link: https://miro.com/app/board/uXjVMCVa9pE=/
 
@@ -25,16 +23,10 @@ Link: https://miro.com/app/board/uXjVMCVa9pE=/
 
 <summary>⚙️ Back-end</summary>
 
-Para execução do front-end siga o readme.md do repositório abaixo.
+To run the back-end follow [readme.md](https://github.com/TechNinjass/midall-backend) from the repository below. The readme describes how to access the routes and test them for a better understanding of the process.
 
-Link: https://github.com/TechNinjass/midall-backend
-
-No readme está descrito como acessar as rotas e testá-las para melhor entendimento do processo.
-
-Para mais detalhes da arquitetura, acesse o link abaixo do 
+For more details of the architecture, visit the link below:
 
 Link: https://miro.com/app/board/uXjVMCTZABU=/
 
 <h1 align="center"> <img src = "https://github.com/TechNinjass/midall-parent/blob/main/docs/Images/backend-miro.png" /></h1>
-
-</details>
