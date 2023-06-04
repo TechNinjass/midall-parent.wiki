@@ -13,7 +13,7 @@ To run the front-end follow [readme.md](https://github.com/TechNinjass/midall-fr
 
 For more details of the architecture, visit the link below:
 
-Link: https://miro.com/app/board/uXjVMCVa9pE=/
+#### 🔗 [Wiki Documentation Link](https://miro.com/app/board/uXjVMCVa9pE=/)
 
 <h1 align="center"> <img src = "https://github.com/TechNinjass/midall-parent/blob/main/docs/Images/frontend-miro.png" /></h1>
 
@@ -23,10 +23,12 @@ Link: https://miro.com/app/board/uXjVMCVa9pE=/
 
 <summary>⚙️ Back-end</summary>
 
-To run the back-end follow [readme.md](https://github.com/TechNinjass/midall-backend) from the repository below. The readme describes how to access the routes and test them for a better understanding of the process.
+To run the back-end follow [readme.md](https://github.com/TechNinjass/midall-backend) from the repository below. 
+
+The readme describes how to access the routes and test them for a better understanding of the process.
 
 For more details of the architecture, visit the link below:
 
-Link: https://miro.com/app/board/uXjVMCTZABU=/
+#### 🔗 [Wiki Documentation Link](https://miro.com/app/board/uXjVMCTZABU=/)
 
 <h1 align="center"> <img src = "https://github.com/TechNinjass/midall-parent/blob/main/docs/Images/backend-miro.png" /></h1>
