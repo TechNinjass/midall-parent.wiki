@@ -12,6 +12,7 @@ Quality Assurance (QA), which can be translated as “Quality Assurance”, refe
 - Code quality analysis is critical to ensure that the developed software meets the customer's requirements and is free of bugs and vulnerabilities. Such code quality directly affects the quality of the software, and it is important for developers to be able to write clean code and well-structured, to ensure that the software meets quality and security standards.
 
 - Furthermore, code quality analysis is a critical part of the software development process, allowing developers to identify issues early, saving time and money in the long run. For these reasons, source code quality analysis is an important and indispensable practice in modern software development.
+- 
 </details>
 
 #### :hammer_and_wrench: SONARCLOUD
