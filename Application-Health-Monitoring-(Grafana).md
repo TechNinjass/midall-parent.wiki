@@ -1,4 +1,4 @@
-## 🛰️ Grafana Logs
+## 🛰️ Application Health Monitoring (Grafana)
 
 
 ## Grafana: Overview and Functionality
