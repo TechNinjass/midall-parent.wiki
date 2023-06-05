@@ -32,6 +32,7 @@ networks:
     name: midall-network
 
 ```
+FLASKR_BACK_DEV_DIR is an environment variable defined in the `.env` file. This variable is the path where the application volume is.
 
 </details>
 
@@ -81,4 +82,11 @@ README-secret.md
 ```
 
 </details>
+
+<br>
+<div align="right">
+<a href="https://www.docker.com/">
+   <img src = "https://img.shields.io/badge/Docker-2a6eef?style=for-the-badge&logo=docker&logoColor=white" />
+</a>
+</div>
 
