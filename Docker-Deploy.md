@@ -34,6 +34,10 @@ networks:
 ```
 FLASKR_BACK_DEV_DIR is an environment variable defined in the `.env` file. This variable is the path where the application volume is.
 
+```java
+FLASKR_BACK_DEV_DIR = project volume path
+```
+
 </details>
 
 
