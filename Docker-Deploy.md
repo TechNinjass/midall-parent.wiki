@@ -1,3 +1,3 @@
 ## 🐳 Docker Deploy
 
-Deploy is the practice of making the application available for use, whether in a development, test, or production environment. Using docker is a way to deploy an application to a server.
+Deploy is the practice of making the application available for use, whether in a development, test, or production environment. Docker is a tool that, through the use of containers, facilitates the deployment of an application. With it it is possible to create images that contain everything necessary for the operation of the application, such as dependencies and libraries. Using docker is a way to deploy an application to a server.
